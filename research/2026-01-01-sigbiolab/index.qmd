@@ -44,7 +44,25 @@ Non-invasive optical neuroimaging system that measures the cortical haemodynamic
 - **Short-separation channels** to remove the superficial (scalp) vascular component.
 - Being an optical technique, it neither produces nor suffers electrical interference, enabling **simultaneous hybrid fNIRS + EEG recordings**.
 
-![NIRSport fNIRS system.](images/fnirs.svg){fig-alt="Participant wearing the NIRSport fNIRS cap" width="80%" fig-align="center"}
+::: {layout="[9,8]" layout-valign="center"}
+
+::: {}
+
+![NIRSport fNIRS system.](images/20261201_092530.fnirs.jpg){fig-alt="Participant wearing the NIRSport fNIRS cap" width="80%" fig-align="center"}
+
+
+
+![NIRSport fNIRS system.](images/20261201_092535.fnirs.jpg){fig-alt="Participant wearing the NIRSport fNIRS cap" width="80%" fig-align="center"}
+
+:::
+
+::: {}
+![NIRSport fNIRS system.](images/20261201_092540.fnirs.jpg){fig-alt="Participant wearing the NIRSport fNIRS cap" width="80%" fig-align="center"}
+:::
+
+:::
+
+
 
 ### Wearable water-based EEG: Bitbrain Versatile
 
@@ -87,7 +105,7 @@ The cage is **fully acoustically conditioned** and equipped for studio-quality p
 - Marani MIR 260E audio processor.
 
 ::: {layout-ncol=2}
-![Faraday cage.](images/faraday-cage.svg){fig-alt="Exterior of the Faraday cage"}
+![Faraday cage.](images/20261201_091911.jaula_exterior.jpg){fig-alt="Exterior of the Faraday cage"}
 
 ![Acoustic conditioning and studio monitors.](images/faraday-acoustic.jpg){fig-alt="Acoustic absorption panels and Yamaha HS8 monitors inside the cage"}
 :::
@@ -118,7 +136,7 @@ The SigBio Lab is open to external researchers and organisations in two ways:
 
 **Service provision.** Research groups, public bodies and companies can book the equipment and technical staff at the public rates listed below.
 
-![A recording session at the SigBio Lab.](images/recording-session.svg){fig-alt="Researcher preparing a participant for an EEG recording" width="80%" fig-align="center"}
+![A recording session at the SigBio Lab.](images/20261201_123430.experimento.jpg){fig-alt="Researcher preparing a participant for an EEG recording" width="80%" fig-align="center"}
 
 ### How to request access
 
