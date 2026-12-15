@@ -1,0 +1,64 @@
+---
+title: "Jornada de cierre del proyecto LATiDOS en el Carmen de la Victoria"
+date: "2026-12-15"
+categories:
+  - "research"
+  - "conferences"
+tags:
+  - "latidos"
+  - "jornada"
+  - "autoencoders"
+  - "neuroimagen"
+  - "granada"
+  - "sipba"
+image: images/foto-grupo-jornada-latidos.jpg
+lightbox: true
+title-block-banner: linear-gradient(135deg, #1d4f91, #0b2e4e)
+---
+
+El **10 de diciembre de 2026** celebramos en el Carmen de la Victoria (Universidad de Granada) la **Jornada de cierre del proyecto LATiDOS** (*LATent variable models to Determine the Onset of neurodegenerative Symptoms*), enmarcada en las *Jornadas en Procesado de Señal y Aplicaciones Biomédicas*. La organizaron [Juan Manuel Górriz Sáez](/people/Juanma_Gorriz/index.qmd) y [Francisco J. Martínez Murcia](/people/Francisco_Martinez/index.qmd), del grupo SiPBA; este último es el investigador principal del proyecto.
+
+![Foto de grupo de los asistentes a la jornada, en el Carmen de la Victoria (10/12/2026).](images/foto-grupo-jornada-latidos.jpg){fig-alt="Foto de grupo de los asistentes a la jornada de cierre de LATiDOS, con la Alhambra al fondo"}
+
+## Una jornada para poner en común los resultados
+
+El objetivo fue reunir, al cierre del proyecto, los resultados obtenidos y las líneas de trabajo abiertas por los miembros del equipo y sus colaboradores. Fue una jornada científica presencial, de 10:30 a 13:30, con ponencias de unos 15 minutos seguidas de 5 minutos de preguntas y una pausa para el café en mitad de la sesión.
+
+Asistieron 12 personas: los siete ponentes, miembros del equipo de investigación y de trabajo del proyecto e investigadores invitados del grupo SiPBA.
+
+## Programa
+
+Se presentaron siete ponencias en dos bloques, separados por el café.
+
+| Hora          | Ponente                                   | Charla                                                                                         |
+|:--------------|:------------------------------------------|:-----------------------------------------------------------------------------------------------|
+| 10:30 – 10:40 | Juan M. Górriz y Francisco J. Martínez Murcia | Bienvenida y presentación de la jornada                                                    |
+| 10:40 – 11:00 | Juan M. Górriz                            | Is K-Fold Cross-Validation Evidence of Generalisation? A unified theory of validation and information fusion |
+| 11:00 – 11:20 | Francisco J. Martínez Murcia              | Seis pilares para evaluar autoencoders como instrumentos de conocimiento científico            |
+| 11:20 – 11:40 | Erick Canales Rodríguez                   | Microstructure MRI                                                                             |
+| 11:40 – 12:00 | Andrés Ortiz                              | Colapso neuronal en redes Dual Flex KAN                                                        |
+| 12:00 – 12:30 | —                                         | *Coffee break*                                                                                 |
+| 12:30 – 12:50 | Carmen Jiménez                            | Do Imaging Features Add Prognostic Value for Glioblastoma Across Centres?                      |
+| 12:50 – 13:10 | Juan Eloy Arco                            | Neural dynamics track the approach to physical exhaustion                                      |
+| 13:10 – 13:30 | Álvaro Zorrilla                           | Una red eléctrica que se cuida sola. Cierre de la jornada                                      |
+
+## Líneas de trabajo presentadas
+
+Las ponencias cubrieron seis líneas de trabajo:
+
+- **Validación y generalización de modelos.** La validación cruzada *k-fold* como evidencia de generalización y una teoría unificada de validación y fusión de información (Górriz).
+- **Modelos de variable latente.** Seis pilares para evaluar el espacio latente de los autoencoders variacionales más allá del ELBO, con un *benchmark* asociado (Martínez Murcia). Es la línea central de LATiDOS.
+- **Neuroimagen cuantitativa.** Resonancia magnética de microestructura (Canales) y valor pronóstico de las características de imagen en glioblastoma con datos multicéntricos (Jiménez).
+- **Arquitecturas de redes neuronales.** Colapso neuronal en redes Dual Flex KAN (Ortiz).
+- **Señales fisiológicas.** Dinámica neural ante la aproximación al agotamiento físico (Arco).
+- **Transferencia a otros dominios.** Redes eléctricas que se mantienen solas (Zorrilla).
+
+## El proyecto LATiDOS
+
+LATiDOS (PID2022-137629OA-I00), con Francisco Jesús Martínez Murcia como investigador principal, se ha desarrollado desde septiembre de 2023 hasta el 31 de diciembre de 2026. Puedes ver sus resultados y publicaciones en la [página del proyecto](/research/projects/2023-09-01-project-latidos/index.qmd).
+
+## Financiación
+
+Jornada organizada en el marco del proyecto PID2022-137629OA-I00, financiado por MICIU/AEI/10.13039/501100011033 y por FEDER, UE.
+
+![](../../research/projects/2023-09-01-project-latidos/MICIU+Cofinanciado+AEI.jpg){width="60%" fig-alt="Logos del Ministerio de Ciencia, Innovación y Universidades, de la Unión Europea (cofinanciado) y de la Agencia Estatal de Investigación"}
